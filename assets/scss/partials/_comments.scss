@@ -60,6 +60,16 @@
   border: 1px dashed var(--c-txt-alt);
 }
 
+#comments {
+  .fcaptcha {
+    margin-bottom: .5rem;
+  }
+  .fcaptcha-widget {
+    border: 1px dashed var(--c-txt-alt);
+    border-radius: 0;
+  }
+}
+
 .comment-header {
   display: flex;
   justify-content: space-between;
